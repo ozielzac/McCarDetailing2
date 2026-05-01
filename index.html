@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>MC CAR Detailing - Premium Auto Care</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <!-- Keeping Google Fonts as high-quality fallbacks matching the requested style -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:wght@300;400;600;700;800;900&family=Inter:wght@300;400;500;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script crossorigin="anonymous" src="https://kit.fontawesome.com/d3b01362e6.js"></script>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#007BFF",
+                        "primary-hover": "#0062cc",
+                        secondary: "#021B44", 
+                        "background-custom": "#050509",
+                        "background-dark": "#0F1115",
+                        "surface-dark": "#0B0F19",
+                        "card-dark": "#15181E",
+                        "text-main": "#FFFFFF",
+                        "text-silver": "#E6E8EB",
+                        "text-gray": "#E4E7EC",
+                    },
+                    fontFamily: {
+                        // "Joyride Ext" for titles/logo areas (H1, H2)
+                        display: ["Joyride Ext", "Orbitron", "sans-serif"],
+                        // "FM Bolyar Sans Pro" for body/text, subtitles (H3), cards
+                        body: ["FM Bolyar Sans Pro", "Inter", "sans-serif"],
+                        sans: ["FM Bolyar Sans Pro", "Inter", "sans-serif"],
+                    },
+                    boxShadow: {
+                        'glow': '0 0 20px rgba(0, 123, 255, 0.3)',
+                        'glow-hover': '0 0 30px rgba(0, 123, 255, 0.5)',
+                    },
+                    keyframes: {
+                        shimmer: {
+                            '0%': { backgroundPosition: '200% 0' },
+                            '100%': { backgroundPosition: '-200% 0' }
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(10px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        },
+                        dropIn: {
+                            '0%': { opacity: '0', transform: 'translateY(-50px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        }
+                    },
+                    animation: {
+                        shimmer: 'shimmer 3s linear infinite',
+                        fadeIn: 'fadeIn 1s ease-out forwards',
+                        // cubic-bezier(0.34, 1.56, 0.64, 1) creates a nice "spring/bounce" effect
+                        dropIn: 'dropIn 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                    }
+                },
+            },
+        };
+    </script>
+    <style>
+        /* 
+           Font Face Definitions 
+           Note: Ensure 'JoyrideExt.woff2' and 'FMBolyarSansPro.woff2' 
+           are placed in your public/fonts folder.
+        */
+        @font-face {
+            font-family: 'Joyride Ext';
+            src: local('Joyride Ext'), local('Joyride-Ext'), url('/fonts/JoyrideExt.woff2') format('woff2');
+            font-weight: 700;
+            font-display: swap;
+        }
+        
+        @font-face {
+            font-family: 'FM Bolyar Sans Pro';
+            src: local('FM Bolyar Sans Pro'), local('FMBolyarSansPro'), url('/fonts/FMBolyarSansPro.woff2') format('woff2');
+            font-weight: 400;
+            font-display: swap;
+        }
+
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0F1115;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #007BFF;
+        }
+        
+        body {
+            font-feature-settings: "cv11", "ss01";
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-background-custom text-white antialiased font-body">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
