@@ -38,7 +38,7 @@ export const Contact: React.FC = () => {
                      <div className="bg-card-dark p-8 rounded-2xl border border-gray-800 flex flex-col items-center">
                         <span className="material-symbols-outlined text-primary text-4xl mb-4">mail</span>
                         <h3 className="text-white font-bold mb-2 font-body">Email</h3>
-                        <p className="text-sm text-gray-400">info@mccardetailing.com</p>
+                        <p className="text-sm text-gray-400">maxc30186@gmail.com</p>
                      </div>
                 </div>
             </main>

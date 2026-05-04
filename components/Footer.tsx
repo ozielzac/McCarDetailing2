@@ -25,9 +25,9 @@ export const Footer: React.FC = () => {
                             214-428-5223
                         </a>
                         <span className="hidden sm:block text-gray-700">|</span>
-                        <a className="hover:text-primary transition-colors flex items-center gap-2 justify-center" href="mailto:info@mccardetailing.com">
+                        <a className="hover:text-primary transition-colors flex items-center gap-2 justify-center" href="mailto:maxc30186@gmail.com">
                             <span className="material-symbols-outlined text-primary text-lg">mail</span>
-                            info@mccardetailing.com
+                            maxc30186@gmail.com
                         </a>
                     </div>
 
